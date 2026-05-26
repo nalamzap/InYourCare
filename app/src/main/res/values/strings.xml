@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">In Your Care</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="medications_title">Medications</string>
+    <string name="visits_title">Visits</string>
+    <string name="vault_title">Vault</string>
+    <string name="add_medication">Add Medicine ✨</string>
+    <string name="edit_medication">Edit Medicine ✏️</string>
+    <string name="log_visit">Log Healthcare Visit 🏥</string>
+    <string name="edit_visit">Edit Visit ✏️</string>
+    <string name="save_medication">Save Medication</string>
+    <string name="save_visit">Save Visit Record</string>
+</resources>
